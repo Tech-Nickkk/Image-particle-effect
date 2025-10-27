@@ -1,0 +1,38 @@
+{
+  "name": "image-particle-effect",
+  "version": "1.0.0",
+  "description": "A lightweight particle animation effect from an image.",
+  "type": "module",
+  
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  
+  "files": [
+    "dist"
+  ],
+  
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.3.3"
+  },
+  "keywords": [
+    "particles",
+    "webgl",
+    "animation",
+    "image-effect",
+    "canvas"
+  ],
+  "author": "Nikhil Dhakad",
+  "license": "MIT"
+}

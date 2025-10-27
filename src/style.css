@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background-color: #111; /* Or your preferred background */
+  overflow: hidden; /* Hides scrollbars */
+}
+
+#particle-container {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
