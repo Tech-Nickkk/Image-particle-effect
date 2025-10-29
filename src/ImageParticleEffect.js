@@ -101,10 +101,12 @@ export class ImageParticleEffect {
 
     setupCanvas() {
         const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-        this.canvas.width = window.innerWidth * dpr;
-        this.canvas.height = window.innerHeight * dpr;
-        this.canvas.style.width = window.innerWidth + "px";
-        this.canvas.style.height = window.innerHeight + "px";
+        const width = this.container.clientWidth;
+        const height = this.container.clientHeight;
+        this.canvas.width = width * dpr;
+        this.canvas.height = height * dpr;
+        this.canvas.style.width = width + "px";
+        this.canvas.style.height = height + "px";
     }
 
     setupWebGL() {
