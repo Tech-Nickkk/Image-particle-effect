@@ -184,7 +184,7 @@ export class ImageParticleEffect {
 
     createParticles(pixels, gl) {
         const centerX = this.canvas.width / 2;
-        const centerY = this.canvas.height / 2 + 50;
+        const centerY = this.canvas.height / 2;
         const positions = [];
         const colors = [];
         const localParticles = [];
