@@ -16,11 +16,7 @@ A lightweight, zero-dependency Vanilla JS library that creates interactive WebGL
 
 ## 🚀 Demo
 
-[**Live Demo →**](https://YOUR-WEBSITE-URL.com)
-
-> **Note:** Add a demo GIF here to showcase your effect!
-> 
-> `![Demo of Image Particle Effect](YOUR-DEMO-GIF-URL.gif)`
+[**Live Demo →**](https://image-particle-library.vercel.app/)
 
 ## 📦 Installation
 ```bash
